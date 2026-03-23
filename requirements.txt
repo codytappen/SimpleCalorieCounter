@@ -1,0 +1,9 @@
+kivy
+requests
+plyer
+opencv-python
+pyzbar
+Pillow
+matplotlib
+kivy_garden.matplotlib
+
